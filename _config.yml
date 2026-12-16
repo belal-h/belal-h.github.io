@@ -1,0 +1,17 @@
+title: Belal Hossain, PhD
+description: Postdoctoral Scholar in Pain Intelligence, Biostatistics & Causal Inference at Stanford University School of Medicine
+theme: jekyll-theme-minimal
+show_downloads: false
+navigation:
+  - title: About
+    url: /
+  - title: Experience & Education
+    url: /experience
+  - title: Publications
+    url: /publications
+  - title: Grants & Tools
+    url: /grants-tools
+  - title: Teaching & Honors
+    url: /teaching-honors
+  - title: Service
+    url: /service
